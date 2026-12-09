@@ -1,0 +1,298 @@
+id,restaurant,dish_name,description,verified_diet,verified_nuts,verified_dairy,verified_gluten,reviewer_status
+D-001,Udupi Corner,Upma,South Indian breakfast.,,,,,completed
+D-002,The Bake House,Chocolate Cake,,,,,,completed
+D-003,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,,,,,pending
+D-004,Punjab Grill House,Murgh Dum Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",,,,,pending
+D-005,Spice Route,Yellow Dal Fry,Tempered yellow lentils.,,,,,pending
+D-006,Spice Route,Aloo Paratha,Stuffed paratha.,,,,,pending
+D-007,Coastal Kitchen,Prawn Fry,Spicy fry.,,,,,pending
+D-008,Wok Express,Egg Fried Rice,Rice stir fried with scrambled egg and soy sauce.,,,,,pending
+D-009,Coastal Kitchen,Chicken Xacuti,,,,,,pending
+D-010,Udupi Corner,Ven Pongal,Peppery rice and lentils.,,,,,pending
+D-011,Green Leaf Cafe,Greek Salad,Fresh salad.,,,,,pending
+D-012,Spice Route,Egg Curry,Boiled eggs in an onion tomato gravy.,,,,,pending
+D-013,Green Leaf Cafe,Greek Salad,"Cucumber, tomato, olives and feta with olive oil.",,,,,pending
+D-014,Wok Express,Chilli Paneer,Indo-Chinese starter.,,,,,pending
+D-015,Chowpatty Bites,Masala Chaas,Spiced summer drink.,,,,,pending
+D-016,Chowpatty Bites,Kanda Poha,Maharashtrian breakfast.,,,,,pending
+D-017,The Bake House,Thali of the Day,Changes daily.,,,,,pending
+D-018,Chowpatty Bites,Pav Bhaji,Spiced mashed vegetables with butter-toasted pav.,,,,,pending
+D-019,Green Leaf Cafe,Chicken Caesar Salad,"Romaine, grilled chicken, croutons, parmesan and a dressing of egg yolk and anchovy.",,,,,pending
+D-020,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,,,,,pending
+D-021,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.",,,,,pending
+D-022,The Bake House,Chawal ki Kheer,Classic kheer.,,,,,pending
+D-023,Green Leaf Cafe,French Fries,Crispy fries.,,,,,pending
+D-024,Spice Route,Keema Pav,Spicy keema with pav.,,,,,pending
+D-025,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.",,,,,pending
+D-026,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,,,,,pending
+D-027,Spice Route,Garlic Naan,"Refined flour bread with garlic and coriander, brushed with butter.",,,,,pending
+D-028,The Bake House,Vegan Kheer,Dairy free kheer.,,,,,pending
+D-029,Chowpatty Bites,Masala Chaas,Spiced summer drink.,,,,,pending
+D-030,Udupi Corner,Medu Vada,Crispy fried urad dal doughnuts.,,,,,pending
+D-031,Coastal Kitchen,Chicken Xacuti,Goan curry.,,,,,pending
+D-032,Spice Route,Palak Paneer,Spinach with cottage cheese.,,,,,pending
+D-033,The Bake House,Gajar ka Halwa,Carrots slow cooked in milk and ghee with almonds.,,,,,pending
+D-034,Coastal Kitchen,Rava Fried Fish,"Fish fillet coated in semolina and spices, pan fried.",,,,,pending
+D-035,Green Leaf Cafe,Hummus with Pita,"Chickpea and sesame dip with olive oil, served with wheat pita.",,,,,pending
+D-036,Wok Express,Chilli Paneer,"Batter fried paneer tossed with peppers, soy and chilli sauce.",,,,,pending
+D-037,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.",,,,,pending
+D-038,Wok Express,Chicken Manchurian,Manchurian gravy.,,,,,pending
+D-039,Punjab Grill House,Jeera Rice,Basmati rice tempered with cumin and ghee.,,,,,pending
+D-040,The Bake House,Dessert of the Day,,,,,,pending
+D-041,Chowpatty Bites,Grandma's Recipe,A family favourite.,,,,,pending
+D-042,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,,,,,pending
+D-043,Chowpatty Bites,Golgappe,"Crisp semolina puris with spiced water, potato and chickpeas.",,,,,pending
+D-044,Punjab Grill House,Aloo Paratha,,,,,,pending
+D-045,The Bake House,Vegan Kheer,Dairy free kheer.,,,,,pending
+D-046,Punjab Grill House,Dal Tadka,Tempered yellow lentils.,,,,,pending
+D-047,Punjab Grill House,Paneer Butter Masala,Soft paneer in a buttery tomato gravy.,,,,,pending
+D-048,Wok Express,Veg Hakka Noodles,,,,,,pending
+D-049,Udupi Corner,Pongal,Peppery rice and lentils.,,,,,pending
+D-050,Coastal Kitchen,Jhinga Fry,Prawns marinated in spices and shallow fried in coconut oil.,,,,,pending
+D-051,Punjab Grill House,Keema Pav,Spicy keema with pav.,,,,,pending
+D-052,Chowpatty Bites,Sizzler of the Week,,,,,,pending
+D-053,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,,,,,pending
+D-054,Chowpatty Bites,Badam Milk,Saffron drink.,,,,,pending
+D-055,The Bake House,Kaju Katli,Diamond shaped sweet.,,,,,pending
+D-056,Punjab Grill House,Egg Curry,Home style curry.,,,,,pending
+D-057,Punjab Grill House,Shahi Paneer,Paneer in shahi gravy.,,,,,pending
+D-058,Spice Route,Gosht Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",,,,,pending
+D-059,Spice Route,Dal Tadka,,,,,,pending
+D-060,Udupi Corner,Combo Meal 3,"Main, rice and a dessert.",,,,,pending
+D-061,Spice Route,Tandoori Roti,Plain roti.,,,,,pending
+D-062,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,,,,,pending
+D-063,Udupi Corner,Bisi Bele Bath,Karnataka style rice.,,,,,pending
+D-064,Chowpatty Bites,Anda Roll,Kolkata style roll.,,,,,pending
+D-065,Spice Route,Chole Bhature,Chickpeas with bhature.,,,,,pending
+D-066,Wok Express,Chicken Manchurian,"Fried chicken balls in a soy, garlic and ginger sauce.",,,,,pending
+D-067,The Bake House,Gulab Jamun,Fried khoya and maida dumplings soaked in rose sugar syrup.,,,,,pending
+D-068,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,,,,,pending
+D-069,Coastal Kitchen,Jhinga Fry,Spicy fry.,,,,,pending
+D-070,Punjab Grill House,Egg Curry,Boiled eggs in an onion tomato gravy.,,,,,pending
+D-071,Chowpatty Bites,Masala Chaas,Spiced summer drink.,,,,,pending
+D-072,The Bake House,Kaju Katli,Diamond shaped sweet.,,,,,pending
+D-073,Green Leaf Cafe,Hummus with Pita,"Chickpea and sesame dip with olive oil, served with wheat pita.",,,,,pending
+D-074,Punjab Grill House,Keema Pav,Spiced minced mutton served with buttered pav buns.,,,,,pending
+D-075,Punjab Grill House,Shahi Paneer,Paneer in shahi gravy.,,,,,pending
+D-076,Udupi Corner,Bisi Bele Bath,"Rice and lentils cooked with vegetables and tamarind, topped with ghee and cashews.",,,,,pending
+D-077,Punjab Grill House,Anda Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",,,,,pending
+D-078,Chowpatty Bites,Dahi Puri,Chaat.,,,,,pending
+D-079,Punjab Grill House,Butter Naan,Tandoor bread.,,,,,pending
+D-080,Spice Route,Today's Soup,Ask your server.,,,,,pending
+D-081,Udupi Corner,Monsoon Special,Seasonal dish.,,,,,pending
+D-082,Green Leaf Cafe,Veg Club Sandwich,,,,,,pending
+D-083,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",,,,,pending
+D-084,Chowpatty Bites,Kanda Poha,"Flattened rice with onions, peanuts and curry leaves.",,,,,pending
+D-085,The Bake House,Eggless Chocolate Cake,Eggless sponge with chocolate ganache.,,,,,pending
+D-086,Spice Route,Malai Kofta,Kofta in malai gravy.,,,,,pending
+D-087,Udupi Corner,Curd Rice,Comfort rice.,,,,,pending
+D-088,Spice Route,Party Platter,Serves four.,,,,,pending
+D-089,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",,,,,pending
+D-090,The Bake House,Kaju Katli,Diamond shaped sweet.,,,,,pending
+D-091,Green Leaf Cafe,Garlic Bread,Toasted garlic bread.,,,,,pending
+D-092,Spice Route,Kadai Chicken,Chicken in kadai masala.,,,,,pending
+D-093,Punjab Grill House,Chef's Special Curry,,,,,,pending
+D-094,Udupi Corner,Masala Dosa,Crispy dosa with potato filling.,,,,,pending
+D-095,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,,,,,pending
+D-096,Chowpatty Bites,Masala Chaas,Spiced buttermilk with roasted cumin.,,,,,pending
+D-097,Udupi Corner,Pongal,"Rice and moong dal cooked soft with pepper, cumin, ghee and cashews.",,,,,pending
+D-098,Spice Route,Chicken Tikka,Tandoor-grilled chicken pieces.,,,,,pending
+D-099,Wok Express,Veg Hakka Noodles,Stir fried noodles.,,,,,pending
+D-100,Chowpatty Bites,Vada Pav,Spiced potato fritter in a pav with chutneys.,,,,,pending
+D-101,Coastal Kitchen,Meen Curry,Coastal curry.,,,,,pending
+D-102,Chowpatty Bites,Dahi Puri,"Puris filled with potato, curd and chutneys, topped with sev.",,,,,pending
+D-103,The Bake House,Mango Lassi,Sweet mango drink.,,,,,pending
+D-104,Green Leaf Cafe,Veg Burger,Classic burger.,,,,,pending
+D-105,Udupi Corner,Medu Vada,Crispy fried urad dal doughnuts.,,,,,pending
+D-106,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",,,,,pending
+D-107,The Bake House,Rasmalai,Bengali sweet.,,,,,pending
+D-108,Udupi Corner,Medu Vada,Lentil fritters.,,,,,pending
+D-109,Chowpatty Bites,Badam Milk,Saffron drink.,,,,,pending
+D-110,Spice Route,Egg Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",,,,,pending
+D-111,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",,,,,pending
+D-112,Wok Express,Chicken Manchurian,Manchurian gravy.,,,,,pending
+D-113,The Bake House,Vegan Kheer,,,,,,pending
+D-114,The Bake House,Rice Kheer,,,,,,pending
+D-115,Spice Route,Murgh Dum Biryani,Hyderabadi style biryani.,,,,,pending
+D-116,Spice Route,Garlic Naan,,,,,,pending
+D-117,Spice Route,Chicken Tikka,,,,,,pending
+D-118,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",,,,,pending
+D-119,Chowpatty Bites,Badam Milk,Saffron drink.,,,,,pending
+D-120,Wok Express,Chicken Momos,Six pieces with red chutney.,,,,,pending
+D-121,Coastal Kitchen,Jhinga Fry,Prawns marinated in spices and shallow fried in coconut oil.,,,,,pending
+D-122,The Bake House,Gajar ka Halwa,Carrots slow cooked in milk and ghee with almonds.,,,,,pending
+D-123,Punjab Grill House,Veg Biryani,Dum cooked rice with vegetables.,,,,,pending
+D-124,Punjab Grill House,Aloo Paratha,Stuffed paratha.,,,,,pending
+D-125,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,,,,,pending
+D-126,Spice Route,Keema Pav,Spiced minced mutton served with buttered pav buns.,,,,,pending
+D-127,Wok Express,Egg Fried Rice,,,,,,pending
+D-128,Coastal Kitchen,Rava Fried Fish,"Fish fillet coated in semolina and spices, pan fried.",,,,,pending
+D-129,The Bake House,Vegan Kheer,Dairy free kheer.,,,,,pending
+D-130,Spice Route,Veg Biryani,Dum cooked rice with vegetables.,,,,,pending
+D-131,Green Leaf Cafe,Margherita Pizza,Classic pizza.,,,,,pending
+D-132,Green Leaf Cafe,French Fries,Potato fries with salt.,,,,,pending
+D-133,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,,,,,pending
+D-134,Punjab Grill House,Paneer Makhani,"Cottage cheese in tomato gravy with butter, cream and cashew paste.",,,,,pending
+D-135,Punjab Grill House,Veg Biryani,Dum cooked rice with vegetables.,,,,,pending
+D-136,The Bake House,Rasmalai,Bengali sweet.,,,,,pending
+D-137,Punjab Grill House,Mutton Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",,,,,pending
+D-138,Spice Route,Chicken Tikka,Tandoor-grilled chicken pieces.,,,,,pending
+D-139,Chowpatty Bites,Vada Pav,Mumbai burger.,,,,,pending
+D-140,Punjab Grill House,Butter Naan,"Leavened refined flour bread from the tandoor, brushed with butter.",,,,,pending
+D-141,Wok Express,Kung Pao Chicken,"Chicken stir fried with peanuts, dried chillies and soy sauce.",,,,,pending
+D-142,The Bake House,Walnut Brownie,,,,,,pending
+D-143,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,,,,,pending
+D-144,Punjab Grill House,Garlic Naan,Naan with garlic.,,,,,pending
+D-145,Wok Express,Veg Momos,Steamed momos.,,,,,pending
+D-146,Chowpatty Bites,Badam Milk,Warm milk with almond paste and saffron.,,,,,pending
+D-147,Coastal Kitchen,Rava Fried Fish,Crispy fried fish.,,,,,pending
+D-148,Punjab Grill House,Chicken Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",,,,,pending
+D-149,Green Leaf Cafe,Greek Salad,"Cucumber, tomato, olives and feta with olive oil.",,,,,pending
+D-150,Punjab Grill House,Dal Makhani,Black lentils slow cooked overnight with butter and cream.,,,,,pending
+D-151,Punjab Grill House,Yellow Dal Fry,Tempered yellow lentils.,,,,,pending
+D-152,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.",,,,,pending
+D-153,Wok Express,Kung Pao Chicken,,,,,,pending
+D-154,Punjab Grill House,Butter Chicken,Chicken in makhani gravy.,,,,,pending
+D-155,Udupi Corner,Medu Vada,Lentil fritters.,,,,,pending
+D-156,Udupi Corner,Masala Dosa,Crispy dosa with potato filling.,,,,,pending
+D-157,Udupi Corner,Masala Dosa,"Fermented rice and lentil crepe filled with potato masala, served with sambar and coconut chutney.",,,,,pending
+D-158,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,,,,,pending
+D-159,Chowpatty Bites,Badam Milk,Warm milk with almond paste and saffron.,,,,,pending
+D-160,Punjab Grill House,Chicken Tikka,Tandoor-grilled chicken pieces.,,,,,pending
+D-161,Green Leaf Cafe,Pesto Pasta,Pasta in green sauce.,,,,,pending
+D-162,Chowpatty Bites,Pav Bhaji,Spiced mashed vegetables with butter-toasted pav.,,,,,pending
+D-163,Wok Express,Chilli Paneer,"Batter fried paneer tossed with peppers, soy and chilli sauce.",,,,,pending
+D-164,Punjab Grill House,Mutton Rogan Josh,Slow cooked Kashmiri curry.,,,,,pending
+D-165,The Bake House,Kaju Katli,,,,,,pending
+D-166,Chowpatty Bites,Fresh Lime Soda,Lime soda.,,,,,pending
+D-167,Punjab Grill House,Dal Makhani,Black lentils slow cooked overnight with butter and cream.,,,,,pending
+D-168,Spice Route,Palak Paneer,Paneer cubes in a smooth spinach gravy.,,,,,pending
+D-169,Coastal Kitchen,Meen Curry,Coastal curry.,,,,,pending
+D-170,Udupi Corner,Curd Rice,"Rice mixed with yoghurt, tempered with mustard and curry leaves.",,,,,pending
+D-171,Punjab Grill House,Veg Biryani,"Basmati rice layered with vegetables, saffron, fried onions, cashews and ghee.",,,,,pending
+D-172,Punjab Grill House,Chicken Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",,,,,pending
+D-173,Chowpatty Bites,Special Rice,,,,,,pending
+D-174,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,,,,,pending
+D-175,Spice Route,Rajma Chawal,Rajma with rice.,,,,,pending
+D-176,Spice Route,Malai Kofta,Fried paneer and potato dumplings in a creamy cashew gravy.,,,,,pending
+D-177,Spice Route,Anda Curry,Home style curry.,,,,,pending
+D-178,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,,,,,pending
+D-179,Spice Route,Kadai Chicken,"Chicken cooked with capsicum, onions and freshly ground kadai masala.",,,,,pending
+D-180,The Bake House,Red Velvet Pastry,Red velvet.,,,,,pending
+D-181,Punjab Grill House,Yellow Dal Fry,Tempered yellow lentils.,,,,,pending
+D-182,Wok Express,Egg Fried Rice,Fried rice.,,,,,pending
+D-183,Wok Express,Veg Momos,Steamed refined flour dumplings filled with cabbage and carrot.,,,,,pending
+D-184,Wok Express,Veg Momos,Steamed momos.,,,,,pending
+D-185,Spice Route,Chole Bhature,Chickpeas with bhature.,,,,,pending
+D-186,Coastal Kitchen,Meen Curry,Kerala style fish curry with coconut milk and kokum.,,,,,pending
+D-187,Wok Express,Chicken Momos,Steamed dumplings with minced chicken filling.,,,,,pending
+D-188,The Bake House,Gajar Halwa,Winter carrot dessert.,,,,,pending
+D-189,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,,,,,pending
+D-190,Punjab Grill House,Garlic Naan,Naan with garlic.,,,,,pending
+D-191,Spice Route,Tandoori Roti,Plain roti.,,,,,pending
+D-192,Green Leaf Cafe,Alfredo Pasta,White sauce pasta.,,,,,pending
+D-193,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",,,,,pending
+D-194,Green Leaf Cafe,Greek Salad,Fresh salad.,,,,,pending
+D-195,Udupi Corner,Masala Dosa,,,,,,pending
+D-196,Coastal Kitchen,Chicken Xacuti,Goan chicken curry with roasted coconut and poppy seeds.,,,,,pending
+D-197,Coastal Kitchen,Fish Rava Fry,Crispy fried fish.,,,,,pending
+D-198,Spice Route,Egg Curry,Home style curry.,,,,,pending
+D-199,Punjab Grill House,Kadai Chicken,Chicken in kadai masala.,,,,,pending
+D-200,Coastal Kitchen,Rava Fried Fish,Crispy fried fish.,,,,,pending
+D-201,Udupi Corner,Ghee Roast Dosa,Roast dosa.,,,,,pending
+D-202,Coastal Kitchen,Meen Curry,,,,,,pending
+D-203,Spice Route,Chole Bhature,Spiced chickpea curry with fried bread made from maida and curd.,,,,,pending
+D-204,The Bake House,Vegan Kheer,Dairy free kheer.,,,,,pending
+D-205,Spice Route,Gosht Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",,,,,pending
+D-206,Chowpatty Bites,Paneer Tikka Roll,Grilled paneer tikka in a wheat roti with mint mayo.,,,,,pending
+D-207,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.",,,,,pending
+D-208,Spice Route,Malai Kofta,Fried paneer and potato dumplings in a creamy cashew gravy.,,,,,pending
+D-209,The Bake House,Rasmalai,Bengali sweet.,,,,,pending
+D-210,Spice Route,Aloo Paratha,Stuffed paratha.,,,,,pending
+D-211,Spice Route,Keema Pav,Spiced minced mutton served with buttered pav buns.,,,,,pending
+D-212,Chowpatty Bites,Pani Puri,Six pieces.,,,,,pending
+D-213,Punjab Grill House,Egg Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",,,,,pending
+D-214,Udupi Corner,Idli Sambar,Steamed idlis.,,,,,pending
+D-215,Punjab Grill House,Kadai Chicken,Chicken in kadai masala.,,,,,pending
+D-216,Green Leaf Cafe,Coleslaw,Creamy slaw.,,,,,pending
+D-217,Chowpatty Bites,Vada Pav,Spiced potato fritter in a pav with chutneys.,,,,,pending
+D-218,Green Leaf Cafe,Chocolate Cake,Rich chocolate cake.,,,,,pending
+D-219,Chowpatty Bites,Golgappe,Six pieces.,,,,,pending
+D-220,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,,,,,pending
+D-221,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,,,,,pending
+D-222,Green Leaf Cafe,Veg Burger,,,,,,pending
+D-223,Punjab Grill House,Murgh Makhani,Chicken in makhani gravy.,,,,,pending
+D-224,Udupi Corner,Bisi Bele Bath,,,,,,pending
+D-225,Spice Route,Shahi Paneer,Paneer in shahi gravy.,,,,,pending
+D-226,Chowpatty Bites,Egg Roll,"Paratha coated with egg, rolled with onions and sauces.",,,,,pending
+D-227,The Bake House,Chocolate Cake,Layered sponge with dark chocolate ganache.,,,,,pending
+D-228,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,,,,,pending
+D-229,Punjab Grill House,Garlic Naan,Naan with garlic.,,,,,pending
+D-230,Udupi Corner,Bisi Bele Bath,"Rice and lentils cooked with vegetables and tamarind, topped with ghee and cashews.",,,,,pending
+D-231,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,,,,,pending
+D-232,Spice Route,Aloo Paratha,Stuffed paratha.,,,,,pending
+D-233,Spice Route,Navratan Korma,Nine-gem vegetable korma.,,,,,pending
+D-234,The Bake House,Chawal ki Kheer,Classic kheer.,,,,,pending
+D-235,Wok Express,Egg Fried Rice,Fried rice.,,,,,pending
+D-236,Chowpatty Bites,Masala Chaas,Spiced buttermilk with roasted cumin.,,,,,pending
+D-237,Udupi Corner,Rava Dosa,Crispy rava dosa.,,,,,pending
+D-238,Chowpatty Bites,Pav Bhaji,Mumbai street classic.,,,,,pending
+D-239,Udupi Corner,House Special Biryani,Our secret recipe.,,,,,pending
+D-240,Wok Express,Chilli Paneer,Indo-Chinese starter.,,,,,pending
+D-241,Coastal Kitchen,Jhinga Fry,Spicy fry.,,,,,pending
+D-243,The Bake House,Rice Kheer,Rice slow cooked in full cream milk with cardamom and almonds.,,,,,pending
+D-244,Wok Express,Chicken Manchurian,Manchurian gravy.,,,,,pending
+D-245,Udupi Corner,Curd Rice,Comfort rice.,,,,,pending
+D-246,Punjab Grill House,Tandoori Roti,Plain roti.,,,,,pending
+D-247,Green Leaf Cafe,French Fries,Crispy fries.,,,,,pending
+D-248,Green Leaf Cafe,Garlic Bread,Toasted garlic bread.,,,,,pending
+D-249,Punjab Grill House,Dal Makhani,Black lentils slow cooked overnight with butter and cream.,,,,,pending
+D-250,Green Leaf Cafe,Veg Burger,"Potato and pea patty in a bun with mayo, lettuce and a cheese slice.",,,,,pending
+D-251,Green Leaf Cafe,Chicken Caesar Salad,Caesar salad.,,,,,pending
+D-252,Spice Route,Subz Biryani,Dum cooked rice with vegetables.,,,,,pending
+D-253,Green Leaf Cafe,Chicken Caesar Salad,"Romaine, grilled chicken, croutons, parmesan and a dressing of egg yolk and anchovy.",,,,,pending
+D-254,Spice Route,Chole Bhature,Chickpeas with bhature.,,,,,pending
+D-255,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,,,,,pending
+D-256,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,,,,,pending
+D-257,Punjab Grill House,Anda Bhurji,Spicy bhurji with pav.,,,,,pending
+D-258,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,,,,,pending
+D-259,Wok Express,Chilli Paneer,Indo-Chinese starter.,,,,,pending
+D-260,Wok Express,Chicken Manchurian,Manchurian gravy.,,,,,pending
+D-261,The Bake House,Kaju Katli,,,,,,pending
+D-262,The Bake House,Gulab Jamun,"Two pieces, served warm.",,,,,pending
+D-263,The Bake House,Red Velvet Pastry,Red velvet.,,,,,pending
+D-264,Udupi Corner,Pongal,Peppery rice and lentils.,,,,,pending
+D-265,The Bake House,Mango Lassi,Yoghurt blended with mango pulp.,,,,,pending
+D-266,Punjab Grill House,Chicken Tikka,Tandoor-grilled chicken pieces.,,,,,pending
+D-267,Green Leaf Cafe,French Fries,Crispy fries.,,,,,pending
+D-268,Spice Route,Mixed Starter Platter,Assorted starters for two.,,,,,pending
+D-269,Spice Route,Dal Makhani,Slow cooked black dal.,,,,,pending
+D-270,Udupi Corner,Thayir Sadam,"Rice mixed with yoghurt, tempered with mustard and curry leaves.",,,,,pending
+D-271,Chowpatty Bites,Dahi Puri,"Puris filled with potato, curd and chutneys, topped with sev.",,,,,pending
+D-272,Udupi Corner,Masala Dosa,"Fermented rice and lentil crepe filled with potato masala, served with sambar and coconut chutney.",,,,,pending
+D-273,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,,,,,pending
+D-275,Chowpatty Bites,Chicken Shawarma,Shawarma roll.,,,,,pending
+D-276,Udupi Corner,Upma,South Indian breakfast.,,,,,pending
+D-277,Punjab Grill House,Jeera Rice,Cumin rice.,,,,,pending
+D-279,Chowpatty Bites,Chicken Shawarma,Grilled chicken in pita with garlic sauce.,,,,,pending
+D-280,Udupi Corner,Pongal,Peppery rice and lentils.,,,,,pending
+D-281,Green Leaf Cafe,French Fries,Crispy fries.,,,,,pending
+D-282,Wok Express,Veg Momos,Steamed momos.,,,,,pending
+D-283,The Bake House,Red Velvet Pastry,Red velvet.,,,,,pending
+D-284,Udupi Corner,Thayir Sadam,Comfort rice.,,,,,pending
+D-285,Coastal Kitchen,Fish Curry,,,,,,pending
+D-286,Green Leaf Cafe,Pesto Pasta,Pasta in green sauce.,,,,,pending
+D-287,Punjab Grill House,Mutton Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",,,,,pending
+D-288,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,,,,,pending
+D-289,Spice Route,Palak Paneer,Paneer cubes in a smooth spinach gravy.,,,,,pending
+D-290,Wok Express,Veg Momos,Steamed momos.,,,,,pending
+D-291,Udupi Corner,Rava Dosa,"Thin crispy crepe made with semolina, rice flour and cumin.",,,,,pending
+D-292,Chowpatty Bites,Poha,"Flattened rice with onions, peanuts and curry leaves.",,,,,pending
+D-293,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,,,,,pending
+D-294,Spice Route,Murgh Dum Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",,,,,pending
+D-295,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.",,,,,pending
+D-296,Chowpatty Bites,Anda Roll,Kolkata style roll.,,,,,pending
+D-297,Green Leaf Cafe,Coleslaw,,,,,,pending
+D-298,The Bake House,Gajar Halwa,Carrots slow cooked in milk and ghee with almonds.,,,,,pending
+D-299,Green Leaf Cafe,Pesto Pasta,Penne in basil pesto with parmesan and pine nuts.,,,,,pending
+D-300,Green Leaf Cafe,Cream of Mushroom Soup,Creamy soup.,,,,,pending
